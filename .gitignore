@@ -1,0 +1,8 @@
+jobs/
+test_files/
+print_status.json
+presets.local.json
+README_ANTIGRAVITY.md
+__pycache__/
+*.pyc
+*.pdf
